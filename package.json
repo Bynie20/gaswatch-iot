@@ -1,0 +1,30 @@
+{
+  "name": "gaswatch-iot",
+  "version": "2.0.0",
+  "description": "GASWATCH IoT + Blockchain Full Local Stack (Hardhat v2.28.x, ethers v5, MQTT, SHA-256, Express Web UI Dashboard)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "node": "npx hardhat node",
+    "compile": "npx hardhat compile",
+    "deploy": "npx hardhat run scripts/deploy.js --network localhost",
+    "processor": "node processor.js",
+    "sensor": "node sensor.js",
+    "sensor:single": "node sensor.js --single",
+    "sensor:leak": "node sensor.js --leak",
+    "sensor:safe": "node sensor.js --safe",
+    "check:sig": "node tools/printStoreSig.js",
+    "check:code": "node tools/checkCode.js",
+    "verify:chain": "node tools/verifyCountAndLast.js",
+    "verify:integrity": "node tools/verifyIntegrity.js"
+  },
+  "dependencies": {
+    "ethers": "5.7.2",
+    "express": "^5.1.0",
+    "mqtt": "^5.0.0"
+  },
+  "devDependencies": {
+    "@nomiclabs/hardhat-ethers": "2.2.3",
+    "hardhat": "2.28.6"
+  }
+}

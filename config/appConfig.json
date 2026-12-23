@@ -1,0 +1,29 @@
+{
+  "brokerUrl": "mqtt://broker.hivemq.com",
+  "topic": "gaswatch/group1-2802430884/telemetry",
+  "devices": [
+    {
+      "deviceId": "GW-01",
+      "location": "kitchen-main"
+    },
+    {
+      "deviceId": "GW-02",
+      "location": "warung-depan"
+    },
+    {
+      "deviceId": "GW-03",
+      "location": "dapur-kost-lt1"
+    },
+    {
+      "deviceId": "GW-04",
+      "location": "dapur-kantin"
+    }
+  ],
+  "lpgThresholdPpm": 1000,
+  "lpgWarningPpm": 600,
+  "smokeThresholdPpm": 400,
+  "smokeWarningPpm": 250,
+  "publishIntervalMs": 5000,
+  "storeMode": "ALL",
+  "dashboardPort": 3000
+}
